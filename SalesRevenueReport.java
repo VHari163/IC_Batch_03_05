@@ -10,7 +10,7 @@ public class SalesRevenueReport {
 
         String url = "jdbc:mysql://localhost:3306/SalesDB";
         String username = "root";
-        String password = "your_password";
+        String password = "Hari@9515";
 
         try {
 
