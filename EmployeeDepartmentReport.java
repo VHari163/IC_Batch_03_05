@@ -10,7 +10,7 @@ public class EmployeeDepartmentReport {
 
         String url = "jdbc:mysql://localhost:3306/CompanyDB";
         String username = "root";
-        String password = "your_password";
+        String password = "Hari@9515";
 
         try {
 
