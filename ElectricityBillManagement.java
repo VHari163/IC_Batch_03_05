@@ -5,7 +5,7 @@ public class ElectricityBillManagement {
         Scanner sc = new Scanner(System.in);
         String url = "jdbc:mysql://localhost:3306/ElectricityDB";
         String username = "root";
-        String password = "your_password";
+        String password = "Hari@9515";
         try {
             Connection con = DriverManager.getConnection(url, username, password);
             int choice;
